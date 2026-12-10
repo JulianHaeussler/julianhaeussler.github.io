@@ -6,7 +6,7 @@ permalink: /publications/
 
 ## Book sections
 
-Stiemer, H., & **Häußler, J.** (2025). Die Auto(sozio)biografie als Genre im Transfer: Eine explorative digitale Korpusanalyse. In L. Rammerstorfer, H. Stiemer, & N. Christian Wolf (Eds.), Autosoziobiografie mit Bourdieu (pp. 259–280). Brill | Fink. https://doi.org/10.30965/9783846768907_012
+Stiemer, H., & **Häußler, J.** (2025). Die Auto(sozio)biografie als Genre im Transfer: Eine explorative digitale Korpusanalyse. In L. Rammerstorfer, H. Stiemer, & N. Christian Wolf (Eds.), Autosoziobiografie mit Bourdieu (pp. 259–280). Brill \| Fink. https://doi.org/10.30965/9783846768907_012
 
 Gius, E., **Häußler, J.,** & von Keitz, J. (2025). Deutschsprachige Prosa als mehrsprachige Prosa: Versuch einer automatischen Erkennung. In B. Lindemann, N. Marx, & H. Seifert (Eds.), (Mehr)Sprachen lernen, lehren, leben. Festschrift für Britta Hufeisen zum 65. Geburtstag (pp. 58–62). Shaker Verlag.
 
@@ -32,7 +32,7 @@ Gerstorfer, D., **Häußler, J.,** & Gius, E. (2024). Reinventing (Literary) Ope
 
 Brottrager, J., Doat, J., **Häußler, J.,** & Weitin, T. (2022). Character Shifts in Harry Potter Fanfiction (T. Weitin, Ed.). https://www.digitalhumanitiescooperation.de/pamphlet-10-character-shifts-in-harry-potter-fanfiction/
 
-**Häußler, J.** (2023a). Fanfiction R rated—A Study of Sensitive Topics in German Fanfiction. Digital Philology | Evolving Scholarship in the Humanities, 7. https://doi.org/10.26083/tuprints-00024720
+**Häußler, J.** (2023a). Fanfiction R rated—A Study of Sensitive Topics in German Fanfiction. Digital Philology \| Evolving Scholarship in the Humanities, 7. https://doi.org/10.26083/tuprints-00024720
 
 ## Preprints
 

@@ -21,7 +21,7 @@
 title: Julian Häußler
 email: julian.haeussler@tu-darmstadt.de
 description: >- # this means to ignore newlines until "baseurl:"
-  Hello there! I'm a PhD candidate in Computational Narratology at the Technical University of Darmstadt (Germany).
+  PhD candidate in Computational Narratology at the Technical University of Darmstadt
 baseurl: "" # the subpath of your site, e.g. /blog
 url: "" # the base hostname & protocol for your site, e.g. http://example.com
 #twitter_username: jekyllrb
