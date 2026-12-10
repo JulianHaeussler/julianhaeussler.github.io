@@ -36,5 +36,5 @@ Brottrager, J., Doat, J., **Häußler, J.,** & Weitin, T. (2023). Character Shif
 
 ## Preprints
 
-Brottrager, J., Doat, J., **Häußler, J.,** & Weitin, T. (2022). Character Shifts in Harry Potter Fanfiction (T. Weitin, Ed.). [https://www.digitalhumanitiescooperation.de/pamphlet-10-character-shifts-in-harry-potter-fanfiction/(https://www.digitalhumanitiescooperation.de/pamphlet-10-character-shifts-in-harry-potter-fanfiction/)
+Brottrager, J., Doat, J., **Häußler, J.,** & Weitin, T. (2022). Character Shifts in Harry Potter Fanfiction (T. Weitin, Ed.). [https://www.digitalhumanitiescooperation.de/pamphlet-10-character-shifts-in-harry-potter-fanfiction/](https://www.digitalhumanitiescooperation.de/pamphlet-10-character-shifts-in-harry-potter-fanfiction/)
 
